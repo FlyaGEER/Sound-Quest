@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Саунд-Квест</title>
+    <link rel="stylesheet" href="style/main.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Саунд-Квест</h1>
+            <p class="subtitle">Музичний виклик</p>
+        </header>
+        
+        <main>
+            <section class="task-info">
+                <h2>Завдання</h2>
+                <p>Перегляньте уривки та впізнайте пісні:</p>
+            </section>
+            
+            <section class="video-section">
+                <h2>Перегляньте уривки</h2>
+                <div class="video-container">
+                    <div class="video-player" id="player1">
+                        <h3>Уривок 1</h3>
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/rsodZcdcR8s?rel=0" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="answer-form">
+                            <label for="answer1">Це пісня:</label>
+                            <input type="text" id="answer1" placeholder="Введіть назву пісні">
+                            <button class="check-btn" data-video="1">Перевірити</button>
+                        </div>
+                        <div class="result" id="result1"></div>
+                    </div>
+                    
+                    <div class="video-player" id="player2">
+                        <h3>Уривок 2</h3>
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/Z8Z51no1TD0?rel=0" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="answer-form">
+                            <label for="answer2">Це пісня:</label>
+                            <input type="text" id="answer2" placeholder="Введіть назву пісні">
+                            <button class="check-btn" data-video="2">Перевірити</button>
+                        </div>
+                        <div class="result" id="result2"></div>
+                    </div>
+                    
+                    <div class="video-player" id="player3">
+                        <h3>Уривок 3</h3>
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/g9EUQ4vdebQ?rel=0" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                            </iframe>
+                        </div>
+                        <div class="answer-form">
+                            <label for="answer3">Це пісня:</label>
+                            <input type="text" id="answer3" placeholder="Введіть назву пісні">
+                            <button class="check-btn" data-video="3">Перевірити</button>
+                        </div>
+                        <div class="result" id="result3"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="reward-section">
+                <h2>Ваша нагорода</h2>
+                <p>Після того, як ви правильно визначите всі три пісні, з'явиться спеціальне відео:</p>
+                <div class="video-reward" id="videoReward">
+                    <h3>🎉 Вітаємо! Ви пройшли Саунд-Квест! 🎉</h3>
+                    <p>Ось ваша нагорода - особливе музичне відео:</p>
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/ow--WGWHuzk?rel=0" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen>
+                        </iframe>
+                    </div>
+                    <div class="completion-message">
+                        <p>Ви чудово справилися з завданням! Тепер насолоджуйтесь музикою!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Саунд-Квест &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="script/main.js"></script>
+</body>
+</html>
